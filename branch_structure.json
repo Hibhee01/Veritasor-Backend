@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/898-audit-export-config-failure-regression",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/898-audit-export-config-failure-regression": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/898-audit-export-config-failure-regression",
+    "origin"
+  ]
+}
